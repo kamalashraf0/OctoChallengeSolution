@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="OctoChallenge.Tests/OctoChallenge.Tests.csproj" />
+  <Project Path="OctoChallenge/OctoChallenge.csproj" />
+</Solution>
